@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or its verification scripts, please cite it as below."
+type: software
+title: "Triadic Prime Partitions, Odd-Composite New-Prime Sequences, and Two-Channel Bounded-Gap Sieves"
+authors:
+  - family-names: "Schuster"
+    given-names: "Matthew"
+    affiliation: "Independent Researcher"
+    email: "research@MatthewSchuster.com"
+    orcid: "https://orcid.org/0009-0001-2452-1447"
+date-released: "2026-12-12"
+version: "1.0.0"
+license:
+  - "CC-BY-4.0"
+  - "MIT"
+repository-code: "https://github.com/research-MatthewSchuster/triadic-twin-prime-sieves"
+keywords:
+  - "prime numbers"
+  - "twin prime conjecture"
+  - "Goldbach's conjecture"
+  - "bounded gaps between primes"
+  - "sieve theory"
+  - "Bateman-Horn conjecture"
+  - "number theory"
+abstract: >-
+  We investigate the sequence S_3 of odd composite integers introducing a novel
+  prime factor and establish its structural isomorphism to prime gap problems.
+  We prove that S_3 = {3p : p is an odd prime}, making n = 9 the unique prime
+  square in the sequence and establishing that consecutive gaps of 6 are
+  equivalent to the Twin Prime Conjecture. Furthermore, we make the modulo 3
+  Identity/Toggle prime partition self-contained, derive the Toggle/Identity
+  Cofactor Rule for shifted Toggle primes p_tg + 2, demonstrate how a k = 38
+  admissible tuple H_38 of diameter 176 (S_3-gap 528) partitions into a balanced
+  19-Toggle + 19-Identity variational system, and prove that Twin Prime pairs
+  correspond to square-free adjacent Rank-1 floor nodes in Goldbach's Comet
+  where localized singular series inversion is suppressed. Finally, we extend
+  the classification to the unit group modulo 30 and present empirical telemetry
+  alongside Bateman-Horn singular series constants on 2x2 Twin-Prime Squares.
+
